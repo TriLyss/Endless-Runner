@@ -1,0 +1,1447 @@
+fileFormatVersion: 2
+guid: e06428dd9e6dcaf4dabbd2cb52e87b56
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 3065
+        width: 727
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff4717013f052264788443a0080bfeb5
+      internalID: 666220379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_1
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 3059
+        width: 867
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff2731013b7d4264ca4ed361db1911eb
+      internalID: -6114367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_2
+      rect:
+        serializedVersion: 2
+        x: 1807
+        y: 3059
+        width: 806
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28db65bcb4ed5ae4ea0b0250f9fead6c
+      internalID: 2097322504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_3
+      rect:
+        serializedVersion: 2
+        x: 2691
+        y: 3071
+        width: 1102
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42033edac989cb3428639178f46b547d
+      internalID: -2110983315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_4
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 2749
+        width: 727
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 372d67dcb0e4a554d8260d766a3c8453
+      internalID: -1531296117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_5
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 2743
+        width: 867
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff6e3a72236194146bc65b08201c6bb7
+      internalID: 1153281213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_6
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 2743
+        width: 804
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff8ef6da6eee4284abbef4697ae248d3
+      internalID: -891398520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_7
+      rect:
+        serializedVersion: 2
+        x: 2691
+        y: 2768
+        width: 1102
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 925ba576005d0844f86ae4468d5bdf9d
+      internalID: -526270754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_8
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 2465
+        width: 727
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08b247acf03dba046a97972d5a839b26
+      internalID: -2135941628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_9
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 2458
+        width: 869
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b680a383168eef418e5c2f09024cebb
+      internalID: 1059602301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_10
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 2458
+        width: 805
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26932c4cecf8c5c47b96b2202006bd61
+      internalID: -836897931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_11
+      rect:
+        serializedVersion: 2
+        x: 2840
+        y: 2432
+        width: 224
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02f4a433ea91d50428ca708c1a660518
+      internalID: -1601307643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_12
+      rect:
+        serializedVersion: 2
+        x: 3098
+        y: 2430
+        width: 224
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 936cce5b0a49e9b4fade070953ee5902
+      internalID: 431754083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_13
+      rect:
+        serializedVersion: 2
+        x: 3357
+        y: 2411
+        width: 231
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c84583d5725ab7249b5eac4828dc36b4
+      internalID: 2054315148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_14
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 2186
+        width: 727
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb1684e87f4accc4badf210f8cbc4715
+      internalID: -713655397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_15
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 2178
+        width: 1728
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fea5e7bf3203d04479d9af99e103aaa4
+      internalID: 113385141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_16
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 1075
+        width: 805
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e31782756dc9c14cad125a7c6079ec2
+      internalID: -1103724530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_17
+      rect:
+        serializedVersion: 2
+        x: 2850
+        y: 2108
+        width: 224
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d54e3018a22f2174697e797ec07d89aa
+      internalID: -1478680607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_18
+      rect:
+        serializedVersion: 2
+        x: 3107
+        y: 2108
+        width: 225
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc1972314a7e9d84e91ea2b27e08c50b
+      internalID: 808965082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_19
+      rect:
+        serializedVersion: 2
+        x: 3369
+        y: 2086
+        width: 229
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98912d058feb2164790e3114530d1ee3
+      internalID: -1912225517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_20
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1834
+        width: 1272
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19b76cfd6ee362a449e80d59f37d4bdb
+      internalID: -167580336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_21
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 1842
+        width: 883
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d74b98d3057112499ae8035e6190782
+      internalID: 571555278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_22
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 1842
+        width: 574
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20768420c2259884988a63d0434e6885
+      internalID: -1432980353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_23
+      rect:
+        serializedVersion: 2
+        x: 3160
+        y: 1793
+        width: 600
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7fb240e14d28f7499027598fe2b8c95
+      internalID: 1300820418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_24
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1528
+        width: 1272
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e70319fb41fb52e419f60d73965013c7
+      internalID: -359247498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_25
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 1528
+        width: 883
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b903fe748cde1814dad28c68de0b4633
+      internalID: -1182677725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_26
+      rect:
+        serializedVersion: 2
+        x: 2563
+        y: 1545
+        width: 410
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d20f6a015c8a4a44b82a7d2eb8f3c98
+      internalID: -1033862757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_27
+      rect:
+        serializedVersion: 2
+        x: 3160
+        y: 1516
+        width: 600
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b44f8f5196b7f19448a23a727106b9be
+      internalID: -1524681867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_28
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1227
+        width: 1272
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1a225e4602cd32419a26c19803e20de
+      internalID: 1348542732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_29
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 1227
+        width: 885
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28dbc8cff0d9844419ce1be4cf34c04d
+      internalID: -881866884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_30
+      rect:
+        serializedVersion: 2
+        x: 2432
+        y: 1227
+        width: 574
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2d329d238e550a46bcbb46b1e13c142
+      internalID: 2051896767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_31
+      rect:
+        serializedVersion: 2
+        x: 3080
+        y: 1243
+        width: 861
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29725c0df5b8ea44799f1f66b602f08e
+      internalID: -506554875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_32
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 922
+        width: 1272
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3deb122daab1f64381c2283405416dd
+      internalID: 279757969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_33
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 922
+        width: 883
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 003c8ae5343115943a2e1b692c2cbbce
+      internalID: -596132682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_34
+      rect:
+        serializedVersion: 2
+        x: 2508
+        y: 912
+        width: 410
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5af994c9b739f24ba02311538edc1aa
+      internalID: -297258196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_35
+      rect:
+        serializedVersion: 2
+        x: 3061
+        y: 936
+        width: 912
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12eee5c015845b24684d6a30b7b87c1f
+      internalID: -2044201671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_36
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 563
+        width: 699
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eb42b003a62aea49b85c799fbdc9864
+      internalID: -848595533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_37
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 576
+        width: 219
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01266cbb10560e04083bb6de0bee0308
+      internalID: -691154487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_38
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 576
+        width: 215
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f8e956a14ed3514f8dcafc54c4ab990
+      internalID: 713147801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_39
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 613
+        width: 188
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85d302289a7cfdc4f9b48564f77e12b6
+      internalID: -763803163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_40
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 613
+        width: 189
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de6b99902a8044f4a9eaf5fd92e5d7fb
+      internalID: 940877080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_41
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 576
+        width: 110
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c78175b79d3990c429d823b4a9f244c1
+      internalID: 416728509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_42
+      rect:
+        serializedVersion: 2
+        x: 2111
+        y: 524
+        width: 102
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f215ce17dc2664f459c28a664de5a51e
+      internalID: 1950562995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_43
+      rect:
+        serializedVersion: 2
+        x: 2289
+        y: 576
+        width: 180
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 776a65fc8e2674042a85e72bbd2f8b4d
+      internalID: 56359098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_44
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 674
+        width: 187
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dba5e7631ba9f344bcf2db8b48b5432
+      internalID: 668943986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_45
+      rect:
+        serializedVersion: 2
+        x: 2773
+        y: 576
+        width: 110
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58f3bb3a255bbd040a7527bfc3ae03bd
+      internalID: 1558774103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_46
+      rect:
+        serializedVersion: 2
+        x: 2871
+        y: 526
+        width: 143
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94e9a955d8b9fb94b8b6b2539d71a23d
+      internalID: 524551918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_47
+      rect:
+        serializedVersion: 2
+        x: 3184
+        y: 563
+        width: 712
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 566c79f4ae1bbd64c98995e067763941
+      internalID: 1381331265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_48
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 301
+        width: 604
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d91f20e2b9f7a244b8cc0313e5a8237b
+      internalID: -588040989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_49
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 176
+        width: 230
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eabc0bec76d3e04fadfc4067a32a80b
+      internalID: 1811665692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_50
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 174
+        width: 225
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 218e8b8a432587e49a19b452c575b7d5
+      internalID: 116437503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_51
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 213
+        width: 199
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ade8ced450ae46d45944943a44f5fd63
+      internalID: -201508254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_52
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 213
+        width: 199
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80678d4af246a56409e525102e671063
+      internalID: 436412269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_53
+      rect:
+        serializedVersion: 2
+        x: 2170
+        y: 123
+        width: 113
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e2be83c67be77d4eb135a16bf78bf42
+      internalID: 1520722710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_54
+      rect:
+        serializedVersion: 2
+        x: 2348
+        y: 176
+        width: 191
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5723cbbd248e22438f20f4c84aa31ba
+      internalID: 1550791608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_55
+      rect:
+        serializedVersion: 2
+        x: 2578
+        y: 274
+        width: 199
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebbc9882946d66544b9a5e0dc2768023
+      internalID: 172004487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_56
+      rect:
+        serializedVersion: 2
+        x: 2832
+        y: 123
+        width: 252
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fca65b7f7c0a0b24b84ea0c2c2afd5e6
+      internalID: -1418808097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_57
+      rect:
+        serializedVersion: 2
+        x: 3184
+        y: 272
+        width: 712
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46d9c9f84b90ef94a979f81385301bee
+      internalID: -1038463702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_58
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 33
+        width: 604
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67ff99f2c47228e45ba40e6a875c5e63
+      internalID: -1049268917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cartoon Game Button Sets_59
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 176
+        width: 121
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 462cf4f7b1c400448a87bf02774e5c41
+      internalID: -1738849256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Cartoon Game Button Sets_0: 666220379
+      Cartoon Game Button Sets_1: -6114367
+      Cartoon Game Button Sets_10: -836897931
+      Cartoon Game Button Sets_11: -1601307643
+      Cartoon Game Button Sets_12: 431754083
+      Cartoon Game Button Sets_13: 2054315148
+      Cartoon Game Button Sets_14: -713655397
+      Cartoon Game Button Sets_15: 113385141
+      Cartoon Game Button Sets_16: -1103724530
+      Cartoon Game Button Sets_17: -1478680607
+      Cartoon Game Button Sets_18: 808965082
+      Cartoon Game Button Sets_19: -1912225517
+      Cartoon Game Button Sets_2: 2097322504
+      Cartoon Game Button Sets_20: -167580336
+      Cartoon Game Button Sets_21: 571555278
+      Cartoon Game Button Sets_22: -1432980353
+      Cartoon Game Button Sets_23: 1300820418
+      Cartoon Game Button Sets_24: -359247498
+      Cartoon Game Button Sets_25: -1182677725
+      Cartoon Game Button Sets_26: -1033862757
+      Cartoon Game Button Sets_27: -1524681867
+      Cartoon Game Button Sets_28: 1348542732
+      Cartoon Game Button Sets_29: -881866884
+      Cartoon Game Button Sets_3: -2110983315
+      Cartoon Game Button Sets_30: 2051896767
+      Cartoon Game Button Sets_31: -506554875
+      Cartoon Game Button Sets_32: 279757969
+      Cartoon Game Button Sets_33: -596132682
+      Cartoon Game Button Sets_34: -297258196
+      Cartoon Game Button Sets_35: -2044201671
+      Cartoon Game Button Sets_36: -848595533
+      Cartoon Game Button Sets_37: -691154487
+      Cartoon Game Button Sets_38: 713147801
+      Cartoon Game Button Sets_39: -763803163
+      Cartoon Game Button Sets_4: -1531296117
+      Cartoon Game Button Sets_40: 940877080
+      Cartoon Game Button Sets_41: 416728509
+      Cartoon Game Button Sets_42: 1950562995
+      Cartoon Game Button Sets_43: 56359098
+      Cartoon Game Button Sets_44: 668943986
+      Cartoon Game Button Sets_45: 1558774103
+      Cartoon Game Button Sets_46: 524551918
+      Cartoon Game Button Sets_47: 1381331265
+      Cartoon Game Button Sets_48: -588040989
+      Cartoon Game Button Sets_49: 1811665692
+      Cartoon Game Button Sets_5: 1153281213
+      Cartoon Game Button Sets_50: 116437503
+      Cartoon Game Button Sets_51: -201508254
+      Cartoon Game Button Sets_52: 436412269
+      Cartoon Game Button Sets_53: 1520722710
+      Cartoon Game Button Sets_54: 1550791608
+      Cartoon Game Button Sets_55: 172004487
+      Cartoon Game Button Sets_56: -1418808097
+      Cartoon Game Button Sets_57: -1038463702
+      Cartoon Game Button Sets_58: -1049268917
+      Cartoon Game Button Sets_59: -1738849256
+      Cartoon Game Button Sets_6: -891398520
+      Cartoon Game Button Sets_7: -526270754
+      Cartoon Game Button Sets_8: -2135941628
+      Cartoon Game Button Sets_9: 1059602301
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
